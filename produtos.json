@@ -9815,7 +9815,7 @@
       "categoria": "GENER/SIMILAR S/GT",
       "precoVenda": 37.96,
       "precoPromocao": 29.99,
-      "estoque": 102,
+      "estoque": 101,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7896112121145?v=1793223362011",
       "tarja": "P",
       "bloqueioPresencial": true,
@@ -42250,7 +42250,7 @@
       "categoria": "CONVENIENCIA",
       "precoVenda": 2.5,
       "precoPromocao": 0,
-      "estoque": 22,
+      "estoque": 21,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/78938847?v=1790984081276"
     },
     {
@@ -42262,7 +42262,7 @@
       "categoria": "CONVENIENCIA",
       "precoVenda": 2.5,
       "precoPromocao": 0,
-      "estoque": 53,
+      "estoque": 52,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/78938854?v=1790984083887"
     },
     {
@@ -48514,7 +48514,7 @@
       "categoria": "GENER/SIMILAR S/GT",
       "precoVenda": 12.71,
       "precoPromocao": 7.99,
-      "estoque": 4,
+      "estoque": 3,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7899095250949?v=1791719023875",
       "tarja": "V",
       "substancia": "FUROSEMIDA",
@@ -51378,7 +51378,7 @@
       "categoria": "PERFUMARIA",
       "precoVenda": 5.99,
       "precoPromocao": 0,
-      "estoque": 7,
+      "estoque": 6,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7896111997130?v=1790116168058"
     },
     {
@@ -55123,7 +55123,7 @@
       "categoria": "GENER/SIMILAR S/GT",
       "precoVenda": 14.99,
       "precoPromocao": 0,
-      "estoque": 1059,
+      "estoque": 1057,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7896714207551?v=1793223457320",
       "tarja": "L",
       "substancia": "DIPIRONA MONOIDRATADA",
@@ -56763,7 +56763,7 @@
       "categoria": "PERFUMARIA",
       "precoVenda": 5.99,
       "precoPromocao": 0,
-      "estoque": 2,
+      "estoque": 1,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7896111999738?v=1789765993036"
     },
     {
@@ -66290,7 +66290,7 @@
       "categoria": "CARTELADOS",
       "precoVenda": 9.99,
       "precoPromocao": 0,
-      "estoque": 150,
+      "estoque": 147,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7896090611799?v=1793224041322",
       "tarja": "L",
       "substancia": "IBUPROFENO",
@@ -85925,7 +85925,7 @@
       "categoria": "PERFUMARIA",
       "precoVenda": 5.99,
       "precoPromocao": 0,
-      "estoque": 9,
+      "estoque": 8,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7891350044898?v=1789766019253"
     },
     {
@@ -88886,7 +88886,7 @@
       "categoria": "GENER/SIMILAR S/GT",
       "precoVenda": 207.42,
       "precoPromocao": 59.99,
-      "estoque": 8,
+      "estoque": 7,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7896004713267?v=1790176426452",
       "tarja": "R",
       "receitaRemota": true,
@@ -158895,7 +158895,7 @@
       "categoria": "PERFUMARIA",
       "precoVenda": 5.99,
       "precoPromocao": 0,
-      "estoque": 3,
+      "estoque": 2,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7896111997161?v=1789766001395"
     },
     {
@@ -160323,6 +160323,18 @@
       "substancia": "ROSUVASTATINA CÁLCICA",
       "registroAnvisa": "1564900140074",
       "classeTerapeutica": "C10A1 - ESTATINAS, INIBIDORES DA REDUTASE HMG-CoA"
+    },
+    {
+      "codigo": "010914",
+      "ean": "7896016807206",
+      "descricao": "Naldecon Pack Cart 6 Comprimidos",
+      "marca": "RECKITT BENCKISER",
+      "laboratorio": "RECKITT BENCKISER",
+      "categoria": "ETICO",
+      "precoVenda": 21.99,
+      "precoPromocao": 0,
+      "estoque": 11,
+      "imagem": ""
     }
   ],
   "duplicidadesExcluidas": [
