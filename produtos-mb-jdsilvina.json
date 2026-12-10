@@ -134,7 +134,7 @@
       "categoria": "ETICO",
       "precoVenda": 29.49,
       "precoPromocao": 0,
-      "estoque": 39,
+      "estoque": 38,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7896026301428?v=1793224086881"
     },
     {
@@ -5843,7 +5843,7 @@
       "categoria": "SIMILAR",
       "precoVenda": 76.95,
       "precoPromocao": 50.99,
-      "estoque": 1,
+      "estoque": 0,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7899095200647?v=1793223941602",
       "tarja": "V",
       "substancia": "LANSOPRAZOL",
@@ -6122,7 +6122,7 @@
       "categoria": "ETICO",
       "precoVenda": 57.19,
       "precoPromocao": 0,
-      "estoque": 2,
+      "estoque": 1,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7896548139585?v=1793224128583",
       "tarja": "R",
       "confirmarReceita": true,
@@ -9293,7 +9293,7 @@
       "categoria": "GENER/SIMILAR S/GT",
       "precoVenda": 11.33,
       "precoPromocao": 6.99,
-      "estoque": 258,
+      "estoque": 257,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7896004708539?v=1793223363115",
       "tarja": "V",
       "substancia": "LOSARTANA POTÁSSICA",
@@ -9439,7 +9439,7 @@
       "categoria": "GENERICO",
       "precoVenda": 37.98,
       "precoPromocao": 24.99,
-      "estoque": 10,
+      "estoque": 9,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7896714225616?v=1793223365139",
       "tarja": "V",
       "substancia": "BETAMETASONA;MALEATO DE DEXCLORFENIRAMINA",
@@ -9455,7 +9455,7 @@
       "categoria": "GENER/SIMILAR S/GT",
       "precoVenda": 11.99,
       "precoPromocao": 0,
-      "estoque": 984,
+      "estoque": 983,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7896714224688?v=1793743013388",
       "tarja": "L",
       "confirmarReceita": true,
@@ -11923,7 +11923,7 @@
       "categoria": "GENERICO",
       "precoVenda": 39.25,
       "precoPromocao": 19.99,
-      "estoque": 36,
+      "estoque": 35,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7898049793310?v=1793223381551",
       "tarja": "V",
       "substancia": "IVERMECTINA",
@@ -12211,7 +12211,7 @@
       "categoria": "GENERICO",
       "precoVenda": 8.99,
       "precoPromocao": 0,
-      "estoque": 17,
+      "estoque": 16,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7898060132600?v=1793223383871",
       "tarja": "V",
       "receitaRemota": true,
@@ -15376,7 +15376,7 @@
       "categoria": "GENER/SIMILAR S/GT",
       "precoVenda": 27.89,
       "precoPromocao": 12.99,
-      "estoque": 12,
+      "estoque": 9,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7898146823026?v=1790695000351",
       "tarja": "V",
       "substancia": "CARVEDILOL",
@@ -16130,7 +16130,7 @@
       "categoria": "GENER/SIMILAR S/GT",
       "precoVenda": 29.98,
       "precoPromocao": 24.99,
-      "estoque": 4,
+      "estoque": 3,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7899547507430?v=1793223402714",
       "tarja": "V",
       "confirmarReceita": true,
@@ -17864,7 +17864,7 @@
       "categoria": "GENER/SIMILAR S/GT",
       "precoVenda": 4.81,
       "precoPromocao": 3.99,
-      "estoque": 48,
+      "estoque": 42,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7896714211978?v=1793223414304",
       "tarja": "V",
       "substancia": "HIDROCLOROTIAZIDA",
@@ -21242,7 +21242,7 @@
       "categoria": "PERFUMARIA",
       "precoVenda": 4.99,
       "precoPromocao": 0,
-      "estoque": 8,
+      "estoque": 7,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7897780207131?v=1793226959980"
     },
     {
@@ -21382,7 +21382,7 @@
       "categoria": "HIGIENE PESSOAL",
       "precoVenda": 7.99,
       "precoPromocao": 0,
-      "estoque": 12,
+      "estoque": 11,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7896049528567?v=1790983087899",
       "subcategoria": "CREME"
     },
@@ -23574,7 +23574,7 @@
       "categoria": "PERFUMARIA",
       "precoVenda": 8.99,
       "precoPromocao": 0,
-      "estoque": 7,
+      "estoque": 6,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/3014260833176?v=1790983226606",
       "subcategoria": "ESCOVA DENTAL"
     },
@@ -25365,7 +25365,7 @@
       "categoria": "HIGIENE PESSOAL",
       "precoVenda": 17.99,
       "precoPromocao": 0,
-      "estoque": 5,
+      "estoque": 4,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7896020160069?v=1790983308394",
       "subcategoria": "TALCO"
     },
@@ -30874,7 +30874,7 @@
       "categoria": "GENER/SIMILAR S/GT",
       "precoVenda": 41.99,
       "precoPromocao": 0,
-      "estoque": 1,
+      "estoque": 0,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7896006212584?v=1790680097879"
     },
     {
@@ -32228,7 +32228,7 @@
       "categoria": "HIGIENE PESSOAL",
       "precoVenda": 4.99,
       "precoPromocao": 0,
-      "estoque": 209,
+      "estoque": 208,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7891150055780?v=1789765846013",
       "subcategoria": "CREME DENTAL"
     },
@@ -34448,7 +34448,7 @@
       "categoria": "FRALDA",
       "precoVenda": 39.99,
       "precoPromocao": 0,
-      "estoque": 26,
+      "estoque": 23,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7896061995477?v=1790983778705",
       "subcategoria": "INFANTIL"
     },
@@ -38686,7 +38686,7 @@
       "categoria": "ETICO",
       "precoVenda": 12.3,
       "precoPromocao": 0,
-      "estoque": 29,
+      "estoque": 28,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7896227800805?v=1793224204567",
       "tarja": "L",
       "substancia": "LEVOMENTOL;CÂNFORA;SALICILATO DE METILA",
@@ -39756,7 +39756,7 @@
       "categoria": "GENER/SIMILAR S/GT",
       "precoVenda": 4.99,
       "precoPromocao": 0,
-      "estoque": 1571,
+      "estoque": 1568,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7898148294121?v=1793743140392",
       "tarja": "L",
       "substancia": "DIPIRONA",
@@ -48595,7 +48595,7 @@
       "categoria": "FR GERIATRICA",
       "precoVenda": 59.99,
       "precoPromocao": 58.99,
-      "estoque": 4,
+      "estoque": 3,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7896007547203?v=1794255202413",
       "subcategoria": "GERIÁTRICA"
     },
@@ -52452,7 +52452,7 @@
       "categoria": "GENER/SIMILAR S/GT",
       "precoVenda": 78.44,
       "precoPromocao": 27.99,
-      "estoque": 23,
+      "estoque": 22,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7891317021955?v=1793223453636",
       "tarja": "V",
       "substancia": "ETINILESTRADIOL;DROSPIRENONA",
@@ -54572,7 +54572,7 @@
       "categoria": "GENER/SIMILAR S/GT",
       "precoVenda": 14.99,
       "precoPromocao": 0,
-      "estoque": 339,
+      "estoque": 337,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7896714207551?v=1793223457320",
       "tarja": "L",
       "substancia": "DIPIRONA MONOIDRATADA",
@@ -56314,7 +56314,7 @@
       "categoria": "VITAMINAS",
       "precoVenda": 49.99,
       "precoPromocao": 0,
-      "estoque": 16,
+      "estoque": 15,
       "imagem": ""
     },
     {
@@ -58759,7 +58759,7 @@
       "categoria": "GENER/SIMILAR S/GT",
       "precoVenda": 19.99,
       "precoPromocao": 0,
-      "estoque": 23,
+      "estoque": 22,
       "imagem": "",
       "substancia": "CIANOCOBALAMINA",
       "registroAnvisa": "1640000070044",
@@ -63917,7 +63917,7 @@
       "categoria": "VITAMINAS",
       "precoVenda": 9.99,
       "precoPromocao": 0,
-      "estoque": 73,
+      "estoque": 72,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7896090611799?v=1793224041322",
       "tarja": "L",
       "substancia": "IBUPROFENO",
@@ -67502,7 +67502,7 @@
       "categoria": "PERF/APLIC/AFERICAO",
       "precoVenda": 15,
       "precoPromocao": 0,
-      "estoque": 221,
+      "estoque": 219,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/0047593?v=1793224048822"
     },
     {
@@ -75273,7 +75273,7 @@
       "categoria": "VAREJO",
       "precoVenda": 2.99,
       "precoPromocao": 0,
-      "estoque": 63,
+      "estoque": 61,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7898953484311?v=1786846970562"
     },
     {
@@ -78488,7 +78488,7 @@
       "categoria": "VITAMINAS",
       "precoVenda": 89.99,
       "precoPromocao": 0,
-      "estoque": 4,
+      "estoque": 3,
       "imagem": ""
     },
     {
@@ -79759,7 +79759,7 @@
       "categoria": "HIGIENE PESSOAL",
       "precoVenda": 3.99,
       "precoPromocao": 0,
-      "estoque": 19,
+      "estoque": 18,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7898417530493?v=1791719197840"
     },
     {
@@ -81947,7 +81947,7 @@
       "categoria": "VITAMINAS",
       "precoVenda": 69.99,
       "precoPromocao": 0,
-      "estoque": 11,
+      "estoque": 10,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7898716459907?v=1791719257821"
     },
     {
@@ -88000,7 +88000,7 @@
       "categoria": "GENERICO",
       "precoVenda": 29.18,
       "precoPromocao": 19.99,
-      "estoque": 2,
+      "estoque": 1,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7896004700656?v=1793223340293",
       "tarja": "V",
       "substancia": "DIPROPIONATO DE BETAMETASONA;ÁCIDO ACETILSALICÍLICO",
@@ -88845,7 +88845,7 @@
       "categoria": "GENERICO",
       "precoVenda": 36.49,
       "precoPromocao": 24.99,
-      "estoque": 2,
+      "estoque": 1,
       "imagem": "",
       "tarja": "R",
       "confirmarReceita": true,
@@ -93628,7 +93628,7 @@
       "categoria": "GENER/SIMILAR S/GT",
       "precoVenda": 16.98,
       "precoPromocao": 11.99,
-      "estoque": 20,
+      "estoque": 19,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7899620912441?v=1793223421069"
     },
     {
@@ -114022,7 +114022,7 @@
       "categoria": "VITAMINAS",
       "precoVenda": 29.99,
       "precoPromocao": 0,
-      "estoque": 7,
+      "estoque": 6,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7898700720129?v=1793224049280"
     },
     {
@@ -129706,7 +129706,7 @@
       "categoria": "GENER/SIMILAR S/GT",
       "precoVenda": 18.83,
       "precoPromocao": 12.99,
-      "estoque": 14,
+      "estoque": 13,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7899095233546?v=1793223370540"
     },
     {
@@ -130329,7 +130329,7 @@
       "categoria": "HIGIENE PESSOAL",
       "precoVenda": 8.99,
       "precoPromocao": 0,
-      "estoque": 8,
+      "estoque": 7,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7702018880409?v=1793225748762",
       "subcategoria": "APARELHO DE BARBEAR"
     },
@@ -133130,7 +133130,7 @@
       "categoria": "HIGIENE PESSOAL",
       "precoVenda": 29.99,
       "precoPromocao": 0,
-      "estoque": 35,
+      "estoque": 34,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7898639695017?v=1789766287893"
     },
     {
