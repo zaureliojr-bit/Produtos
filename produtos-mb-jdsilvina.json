@@ -1904,7 +1904,7 @@
       "categoria": "ETICO",
       "precoVenda": 51.67,
       "precoPromocao": 0,
-      "estoque": 1,
+      "estoque": 0,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7896548112908?v=1793224107340",
       "tarja": "R",
       "confirmarReceita": true,
@@ -6039,7 +6039,7 @@
       "categoria": "ETICO",
       "precoVenda": 28.97,
       "precoPromocao": 0,
-      "estoque": 6,
+      "estoque": 5,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7891142165770?v=1793224128567",
       "tarja": "R",
       "confirmarReceita": true,
@@ -6106,7 +6106,7 @@
       "categoria": "GENER/SIMILAR S/GT",
       "precoVenda": 30.38,
       "precoPromocao": 16.99,
-      "estoque": 19,
+      "estoque": 18,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7896004708959?v=1793223341414",
       "tarja": "V",
       "substancia": "ESPIRONOLACTONA",
@@ -6792,7 +6792,7 @@
       "categoria": "SIMILAR",
       "precoVenda": 2.99,
       "precoPromocao": 0,
-      "estoque": 33,
+      "estoque": 32,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7896006257950?v=1793223944942"
     },
     {
@@ -7067,7 +7067,7 @@
       "categoria": "ETICO",
       "precoVenda": 163.64,
       "precoPromocao": 134.99,
-      "estoque": 2,
+      "estoque": 1,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7896181918943?v=1793224133620",
       "tarja": "V",
       "substancia": "BUDESONIDA;FUMARATO DE FORMOTEROL DI-HIDRATADO",
@@ -8900,7 +8900,7 @@
       "categoria": "ANTICONCEPCIONAL",
       "precoVenda": 30.23,
       "precoPromocao": 25.7,
-      "estoque": 1,
+      "estoque": 0,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7896112424123?v=1793223951727",
       "tarja": "V",
       "substancia": "ETINILESTRADIOL;GESTODENO",
@@ -9455,7 +9455,7 @@
       "categoria": "GENER/SIMILAR S/GT",
       "precoVenda": 11.99,
       "precoPromocao": 0,
-      "estoque": 976,
+      "estoque": 973,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7896714224688?v=1793743013388",
       "tarja": "L",
       "confirmarReceita": true,
@@ -10589,7 +10589,7 @@
       "categoria": "GENER/SIMILAR S/GT",
       "precoVenda": 13.99,
       "precoPromocao": 0,
-      "estoque": 12,
+      "estoque": 11,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7891721019999?v=1793223373586",
       "tarja": "V",
       "substancia": "LEVOTIROXINA SÓDICA",
@@ -16301,7 +16301,7 @@
       "categoria": "GENER/SIMILAR S/GT",
       "precoVenda": 20,
       "precoPromocao": 19.99,
-      "estoque": 60,
+      "estoque": 59,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7898060134154?v=1793223403806",
       "tarja": "V",
       "substancia": "OMEPRAZOL",
@@ -16383,7 +16383,7 @@
       "categoria": "ETICO",
       "precoVenda": 65.43,
       "precoPromocao": 0,
-      "estoque": 2,
+      "estoque": 3,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7898074614857?v=1790177860564",
       "tarja": "V",
       "substancia": "ÁCIDO URSODESOXICÓLICO",
@@ -16600,7 +16600,7 @@
       "categoria": "GENER/SIMILAR S/GT",
       "precoVenda": 14.99,
       "precoPromocao": 14.99,
-      "estoque": 46,
+      "estoque": 43,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7891317127800?v=1793223406749",
       "tarja": "V",
       "substancia": "TADALAFILA",
@@ -18645,7 +18645,7 @@
       "categoria": "GENERICO",
       "precoVenda": 17.99,
       "precoPromocao": 14.99,
-      "estoque": 82,
+      "estoque": 81,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7896112194576?v=1793223418840",
       "tarja": "V",
       "substancia": "DEXAMETASONA",
@@ -19804,7 +19804,7 @@
       "categoria": "ETICO CONTROLADO",
       "precoVenda": 47.99,
       "precoPromocao": 0,
-      "estoque": 5,
+      "estoque": 4,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7895858000004?v=1793224184444",
       "tarja": "R",
       "receitaRemota": true,
@@ -20795,7 +20795,7 @@
       "categoria": "TINTURA",
       "precoVenda": 24.99,
       "precoPromocao": 0,
-      "estoque": 3,
+      "estoque": 1,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7896014162192?v=1790983055301",
       "subcategoria": "PERMANENTE"
     },
@@ -21755,7 +21755,7 @@
       "categoria": "HIGIENE PESSOAL",
       "precoVenda": 6.99,
       "precoPromocao": 0,
-      "estoque": 15,
+      "estoque": 14,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7898422746759?v=1790983111200",
       "subcategoria": "BARRA"
     },
@@ -25149,7 +25149,7 @@
       "categoria": "FR INFANTIL",
       "precoVenda": 39.99,
       "precoPromocao": 0,
-      "estoque": 43,
+      "estoque": 41,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7896061995903?v=1791719602402",
       "subcategoria": "INFANTIL"
     },
@@ -25415,7 +25415,7 @@
       "categoria": "VAREJO",
       "precoVenda": 4.99,
       "precoPromocao": 0,
-      "estoque": 21,
+      "estoque": 20,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7896902211544?v=1789766486114",
       "subcategoria": "ÁGUA OXIGENADA"
     },
@@ -27502,7 +27502,7 @@
       "categoria": "TINTURA",
       "precoVenda": 24.99,
       "precoPromocao": 0,
-      "estoque": 8,
+      "estoque": 7,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7891182016247?v=1792849822876",
       "subcategoria": "PERMANENTE"
     },
@@ -27671,7 +27671,7 @@
       "categoria": "TINTURA",
       "precoVenda": 26.99,
       "precoPromocao": 0,
-      "estoque": 3,
+      "estoque": 1,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7891182016469?v=1790983418820",
       "subcategoria": "TONALIZANTE"
     },
@@ -28548,7 +28548,7 @@
       "categoria": "CONVENIENCIA",
       "precoVenda": 3.49,
       "precoPromocao": 0,
-      "estoque": 38,
+      "estoque": 37,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7895800304211?v=1790983470531"
     },
     {
@@ -29570,7 +29570,7 @@
       "categoria": "ETICO",
       "precoVenda": 37.99,
       "precoPromocao": 0,
-      "estoque": 1,
+      "estoque": 0,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7891010246952?v=1793224190990",
       "tarja": "V",
       "substancia": "CLORIDRATO DE PSEUDOEFEDRINA;PARACETAMOL",
@@ -32457,7 +32457,7 @@
       "categoria": "TINTURA",
       "precoVenda": 14.99,
       "precoPromocao": 0,
-      "estoque": 5,
+      "estoque": 4,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7896013544197?v=1794255164197",
       "subcategoria": "PERMANENTE"
     },
@@ -34410,7 +34410,7 @@
       "categoria": "HIGIENE PESSOAL",
       "precoVenda": 9.99,
       "precoPromocao": 8.99,
-      "estoque": 5,
+      "estoque": 4,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7899674021946?v=1790983776288",
       "subcategoria": "AEROSSOL"
     },
@@ -36136,7 +36136,7 @@
       "categoria": "PERF/APLIC/AFERICAO",
       "precoVenda": 2,
       "precoPromocao": 0,
-      "estoque": 948,
+      "estoque": 947,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/0000000309288?v=1793224007512"
     },
     {
@@ -38328,7 +38328,7 @@
       "categoria": "CONVENIENCIA",
       "precoVenda": 6.99,
       "precoPromocao": 0,
-      "estoque": 6,
+      "estoque": 5,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7896423438994?v=1789767100342"
     },
     {
@@ -38686,7 +38686,7 @@
       "categoria": "ETICO",
       "precoVenda": 12.3,
       "precoPromocao": 0,
-      "estoque": 28,
+      "estoque": 27,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7896227800805?v=1793224204567",
       "tarja": "L",
       "substancia": "LEVOMENTOL;CÂNFORA;SALICILATO DE METILA",
@@ -39255,7 +39255,7 @@
       "categoria": "PERFUMARIA",
       "precoVenda": 29.99,
       "precoPromocao": 0,
-      "estoque": 14,
+      "estoque": 13,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7891109714492?v=1789766316154"
     },
     {
@@ -39756,7 +39756,7 @@
       "categoria": "GENER/SIMILAR S/GT",
       "precoVenda": 4.99,
       "precoPromocao": 0,
-      "estoque": 1548,
+      "estoque": 1545,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7898148294121?v=1793743140392",
       "tarja": "L",
       "substancia": "DIPIRONA",
@@ -41548,7 +41548,7 @@
       "categoria": "GENER/SIMILAR S/GT",
       "precoVenda": 35.78,
       "precoPromocao": 0,
-      "estoque": 2,
+      "estoque": 1,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7896874720013?v=1790679684922",
       "substancia": "EUCALIPTUS GLOBULUS  LABILL",
       "registroAnvisa": "1540000350024",
@@ -42188,7 +42188,7 @@
       "categoria": "GENERICO",
       "precoVenda": 29.3,
       "precoPromocao": 24.99,
-      "estoque": 22,
+      "estoque": 21,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7891317002497?v=1793223438373",
       "tarja": "V",
       "confirmarReceita": true,
@@ -42370,7 +42370,7 @@
       "categoria": "HIGIENE PESSOAL",
       "precoVenda": 10.99,
       "precoPromocao": 0,
-      "estoque": 3,
+      "estoque": 9,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7891010793463?v=1794255187600",
       "subcategoria": "NORMAL"
     },
@@ -42466,7 +42466,7 @@
       "categoria": "VAREJO",
       "precoVenda": 3.99,
       "precoPromocao": 0,
-      "estoque": 47,
+      "estoque": 46,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7898283815106?v=1790984150420"
     },
     {
@@ -45209,7 +45209,7 @@
       "categoria": "ETICO",
       "precoVenda": 52.41,
       "precoPromocao": 0,
-      "estoque": 2,
+      "estoque": 1,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7891317015060?v=1793224017154",
       "tarja": "V",
       "substancia": "BETAMETASONA;MALEATO DE DEXCLORFENIRAMINA",
@@ -45629,7 +45629,7 @@
       "categoria": "GENERICO",
       "precoVenda": 29.81,
       "precoPromocao": 19.99,
-      "estoque": 5,
+      "estoque": 4,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7896523208855?v=1793223443262",
       "tarja": "V",
       "confirmarReceita": true,
@@ -47321,7 +47321,7 @@
       "categoria": "PERFUMARIA",
       "precoVenda": 59.99,
       "precoPromocao": 0,
-      "estoque": 62,
+      "estoque": 32,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7896311708314?v=1789765841270"
     },
     {
@@ -48416,7 +48416,7 @@
       "categoria": "PREMIUM 10",
       "precoVenda": 35.5,
       "precoPromocao": 29.99,
-      "estoque": 197,
+      "estoque": 195,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7896004773957?v=1793224020063",
       "tarja": "L",
       "substancia": "NAPROXENO SÓDICO",
@@ -50032,7 +50032,7 @@
       "categoria": "PERF/APLIC/AFERICAO",
       "precoVenda": 29.99,
       "precoPromocao": 0,
-      "estoque": 6,
+      "estoque": 5,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7896012880258?v=1789766142873"
     },
     {
@@ -52043,7 +52043,7 @@
       "categoria": "VAREJO",
       "precoVenda": 30.99,
       "precoPromocao": 0,
-      "estoque": 2,
+      "estoque": 1,
       "imagem": ""
     },
     {
@@ -55941,7 +55941,7 @@
       "categoria": "PERFUMARIA",
       "precoVenda": 15.99,
       "precoPromocao": 0,
-      "estoque": 4,
+      "estoque": 6,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7891150065338?v=1789766965102",
       "subcategoria": "LÍQUIDO"
     },
@@ -58956,7 +58956,7 @@
       "categoria": "HIGIENE PESSOAL",
       "precoVenda": 21.99,
       "precoPromocao": 0,
-      "estoque": 1,
+      "estoque": 4,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7891150097353?v=1794255220964",
       "subcategoria": "SHAMPOO"
     },
@@ -67224,7 +67224,7 @@
       "categoria": "GENER/SIMILAR S/GT",
       "precoVenda": 22.99,
       "precoPromocao": 0,
-      "estoque": 2,
+      "estoque": 1,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7896331708837?v=1793224048222"
     },
     {
@@ -67502,7 +67502,7 @@
       "categoria": "PERF/APLIC/AFERICAO",
       "precoVenda": 15,
       "precoPromocao": 0,
-      "estoque": 209,
+      "estoque": 208,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/0047593?v=1793224048822"
     },
     {
@@ -74088,7 +74088,7 @@
       "categoria": "VAREJO",
       "precoVenda": 9.99,
       "precoPromocao": 0,
-      "estoque": 1,
+      "estoque": 0,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7897757050111?v=1789766282886"
     },
     {
@@ -76399,7 +76399,7 @@
       "categoria": "ETICO",
       "precoVenda": 26.92,
       "precoPromocao": 0,
-      "estoque": 1,
+      "estoque": 0,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7891058005993?v=1790177795881",
       "tarja": "L",
       "substancia": "CAFEÍNA ANIDRA;DIPIRONA MONOIDRATADA",
@@ -81231,7 +81231,7 @@
       "categoria": "GENER/SIMILAR S/GT",
       "precoVenda": 157.61,
       "precoPromocao": 99.99,
-      "estoque": 14,
+      "estoque": 13,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7896004821948?v=1793223492171",
       "tarja": "V",
       "substancia": "DAPAGLIFLOZINA",
@@ -83387,7 +83387,7 @@
       "categoria": "PREMIUM 10",
       "precoVenda": 34.9,
       "precoPromocao": 0,
-      "estoque": 0,
+      "estoque": 26,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7896714225586?v=1793224069917",
       "tarja": "V",
       "substancia": "BETAMETASONA;MALEATO DE DEXCLORFENIRAMINA",
@@ -87799,7 +87799,7 @@
       "categoria": "GENERICO",
       "precoVenda": 19.99,
       "precoPromocao": 0,
-      "estoque": 17,
+      "estoque": 16,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7891317424565?v=1793223339205",
       "tarja": "V",
       "substancia": "MELOXICAM",
@@ -90690,7 +90690,7 @@
       "categoria": "ETICO",
       "precoVenda": 73.19,
       "precoPromocao": 0,
-      "estoque": 1,
+      "estoque": 2,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7896658015427?v=1790177854461",
       "tarja": "V",
       "substancia": "ROSUVASTATINA CÁLCICA",
@@ -92878,7 +92878,7 @@
       "categoria": "GENERICO",
       "precoVenda": 60,
       "precoPromocao": 39.99,
-      "estoque": 1,
+      "estoque": 2,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7891317452971?v=1793223414734",
       "tarja": "V",
       "substancia": "DOMPERIDONA",
@@ -93120,7 +93120,7 @@
       "categoria": "ETICO",
       "precoVenda": 29.99,
       "precoPromocao": 0,
-      "estoque": 8,
+      "estoque": 7,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7896094916227?v=1793223988138",
       "tarja": "L",
       "substancia": "DIPIRONA MONOIDRATADA",
@@ -96090,7 +96090,7 @@
       "categoria": "VAREJO",
       "precoVenda": 12.99,
       "precoPromocao": 0,
-      "estoque": 3,
+      "estoque": 2,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7896544900165?v=1792849903618",
       "subcategoria": "HIPOALERGÊNICO"
     },
@@ -100055,7 +100055,7 @@
       "categoria": "CONVENIENCIA",
       "precoVenda": 6.99,
       "precoPromocao": 0,
-      "estoque": 6,
+      "estoque": 5,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7896423420180?v=1790983978030"
     },
     {
@@ -100182,7 +100182,7 @@
       "categoria": "HIGIENE PESSOAL",
       "precoVenda": 6.99,
       "precoPromocao": 0,
-      "estoque": 5,
+      "estoque": 8,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7891150026025?v=1790983993438",
       "subcategoria": "BARRA"
     },
@@ -100520,7 +100520,7 @@
       "categoria": "PERFUMARIA",
       "precoVenda": 6.99,
       "precoPromocao": 0,
-      "estoque": 0,
+      "estoque": 5,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7898422746827?v=1789766926972",
       "subcategoria": "BARRA"
     },
@@ -100873,7 +100873,7 @@
       "categoria": "PERFUMARIA",
       "precoVenda": 22.99,
       "precoPromocao": 0,
-      "estoque": 1,
+      "estoque": 4,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7896020161738?v=1789866888030",
       "subcategoria": "TALCO"
     },
@@ -110721,7 +110721,7 @@
       "categoria": "HIGIENE PESSOAL",
       "precoVenda": 1.2,
       "precoPromocao": 0,
-      "estoque": 0,
+      "estoque": 216,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/0630941057858?v=1786846954783"
     },
     {
@@ -120852,7 +120852,7 @@
       "categoria": "HIGIENE PESSOAL",
       "precoVenda": 8.99,
       "precoPromocao": 0,
-      "estoque": 2,
+      "estoque": 4,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7891150095328?v=1789766985064",
       "subcategoria": "LÍQUIDO"
     },
@@ -124778,7 +124778,7 @@
       "categoria": "HIGIENE PESSOAL",
       "precoVenda": 1.2,
       "precoPromocao": 1,
-      "estoque": 0,
+      "estoque": 323,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/074468153424?v=1789767011843",
       "subcategoria": "BARRA"
     },
@@ -124791,7 +124791,7 @@
       "categoria": "HIGIENE PESSOAL",
       "precoVenda": 1.2,
       "precoPromocao": 1,
-      "estoque": 0,
+      "estoque": 216,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/074468153417?v=1789767013621",
       "subcategoria": "BARRA"
     },
@@ -130889,7 +130889,7 @@
       "categoria": "ETICO",
       "precoVenda": 19.99,
       "precoPromocao": 0,
-      "estoque": 16,
+      "estoque": 15,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7896015591007?v=1790983959000",
       "subcategoria": "ADESIVO PARA DENTADURA"
     },
@@ -132261,7 +132261,7 @@
       "categoria": "HIGIENE PESSOAL",
       "precoVenda": 1.2,
       "precoPromocao": 1,
-      "estoque": 0,
+      "estoque": 108,
       "imagem": ""
     },
     {
