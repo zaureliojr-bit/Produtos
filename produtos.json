@@ -3877,7 +3877,7 @@
       "categoria": "GENER/SIMILAR S/GT",
       "precoVenda": 27.97,
       "precoPromocao": 0,
-      "estoque": 1,
+      "estoque": 0,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7898158690395?v=1793742957059",
       "tarja": "L",
       "substancia": "DELTAMETRINA",
@@ -8180,7 +8180,7 @@
       "categoria": "GENER/SIMILAR S/GT",
       "precoVenda": 19.99,
       "precoPromocao": 0,
-      "estoque": 3,
+      "estoque": 2,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7896004713625?v=1793223350788",
       "tarja": "V",
       "substancia": "ENANTATO DE ESTRADIOL;ALGESTONA ACETOFENIDA",
@@ -18306,7 +18306,7 @@
       "categoria": "CARTELADOS",
       "precoVenda": 8.5,
       "precoPromocao": 0,
-      "estoque": 380,
+      "estoque": 379,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7891058017392?v=1793743076092",
       "tarja": "L",
       "substancia": "CITRATO DE ORFENADRINA;CAFEÍNA ANIDRA;DIPIRONA MONOIDRATADA",
@@ -29404,7 +29404,7 @@
       "categoria": "HIGIENE PESSOAL",
       "precoVenda": 29.99,
       "precoPromocao": 0,
-      "estoque": 8,
+      "estoque": 7,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/4005808315697?v=1790983459449",
       "subcategoria": "HIDRATANTE"
     },
@@ -100142,7 +100142,7 @@
       "categoria": "GENER/SIMILAR S/GT",
       "precoVenda": 44.4,
       "precoPromocao": 34.99,
-      "estoque": 27,
+      "estoque": 25,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7898146823422?v=1793223399648",
       "tarja": "R",
       "receitaRemota": true,
@@ -100530,7 +100530,7 @@
       "categoria": "ETICO",
       "precoVenda": 8.5,
       "precoPromocao": 0,
-      "estoque": 380,
+      "estoque": 379,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7891058002916?v=1793997525012"
     },
     {
@@ -103581,7 +103581,7 @@
       "categoria": "HIGIENE PESSOAL",
       "precoVenda": 22.99,
       "precoPromocao": 0,
-      "estoque": 30,
+      "estoque": 29,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7896007542871?v=1786846505543",
       "subcategoria": "INTERNO"
     },
@@ -113183,7 +113183,7 @@
       "categoria": "CR ALIS E MATIZADOR",
       "precoVenda": 30.99,
       "precoPromocao": 0,
-      "estoque": 9,
+      "estoque": 8,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7908458318018?v=1787239360244",
       "subcategoria": "CREME DE TRATAMENTO"
     },
@@ -159899,7 +159899,7 @@
       "categoria": "PERF/APLIC/AFERICAO",
       "precoVenda": 15,
       "precoPromocao": 0,
-      "estoque": 6503,
+      "estoque": 6502,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/0047595?v=1790989232533"
     },
     {
