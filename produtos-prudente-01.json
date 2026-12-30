@@ -6589,7 +6589,7 @@
       "categoria": "ETICO",
       "precoVenda": 57.19,
       "precoPromocao": 0,
-      "estoque": 1,
+      "estoque": 0,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7896548139585?v=1793224128583",
       "tarja": "R",
       "confirmarReceita": true,
@@ -17251,7 +17251,7 @@
       "categoria": "GENER/SIMILAR S/GT",
       "precoVenda": 120,
       "precoPromocao": 0,
-      "estoque": 2,
+      "estoque": 1,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7891317481629?v=1793223402893",
       "tarja": "P",
       "bloqueioPresencial": true,
@@ -34043,7 +34043,7 @@
       "categoria": "PERFUMARIA",
       "precoVenda": 6.95,
       "precoPromocao": 0,
-      "estoque": 2,
+      "estoque": 1,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7896150000013?v=1790983660697",
       "subcategoria": "CREME DE TRATAMENTO"
     },
@@ -34337,7 +34337,7 @@
       "categoria": "HIGIENE PESSOAL",
       "precoVenda": 19.99,
       "precoPromocao": 0,
-      "estoque": 3,
+      "estoque": 2,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7791293038155?v=1786847444743",
       "subcategoria": "AEROSSOL"
     },
@@ -37000,7 +37000,7 @@
       "categoria": "PERFUMARIA",
       "precoVenda": 10.99,
       "precoPromocao": 0,
-      "estoque": 3,
+      "estoque": 2,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7897780201818?v=1791718966706"
     },
     {
@@ -38632,7 +38632,7 @@
       "categoria": "PERFUMARIA",
       "precoVenda": 11.99,
       "precoPromocao": 9.99,
-      "estoque": 14,
+      "estoque": 13,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7897042007226?v=1790983890735",
       "subcategoria": "CREME DE TRATAMENTO"
     },
@@ -59317,7 +59317,7 @@
       "categoria": "GENER/SIMILAR S/GT",
       "precoVenda": 9.99,
       "precoPromocao": 0,
-      "estoque": 137,
+      "estoque": 136,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7898226050229?v=1794346306924"
     },
     {
@@ -74449,7 +74449,7 @@
       "categoria": "PERFUMARIA",
       "precoVenda": 3.99,
       "precoPromocao": 0,
-      "estoque": 8,
+      "estoque": 7,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7898472255898?v=1790686101001",
       "subcategoria": "COLA"
     },
@@ -85479,7 +85479,7 @@
       "categoria": "DERMOCOSMETICO",
       "precoVenda": 59.99,
       "precoPromocao": 0,
-      "estoque": 9,
+      "estoque": 8,
       "imagem": "https://farmatech-imagens-proxy.zaureliojr.workers.dev/7897230305165?v=1793224280958"
     },
     {
@@ -142108,7 +142108,7 @@
       "categoria": "GENER/SIMILAR S/GT",
       "precoVenda": 59.99,
       "precoPromocao": 0,
-      "estoque": 23,
+      "estoque": 21,
       "imagem": "",
       "tarja": "P",
       "bloqueioPresencial": true,
